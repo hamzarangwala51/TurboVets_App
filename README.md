@@ -1,4 +1,4 @@
-# TurboJets Messaging + Internal Tools
+# TurboVets Messaging + Internal Tools
 
 This repository contains a Flutter messaging experience and an Angular + Tailwind internal dashboard that is intended to be loaded inside the Flutter app via WebView.
 
@@ -6,7 +6,7 @@ This repository contains a Flutter messaging experience and an Angular + Tailwin
 /flutter_app/   # Flutter project
 /webpage/       # Angular dashboard
 ```
-/ TurboJets_App (Assumed Folder name, replace wherver necessary)
+/ TurboVets_App (Assumed Folder name, replace wherver necessary)
 
 ## Prerequisites
 - Flutter SDK
@@ -15,7 +15,7 @@ This repository contains a Flutter messaging experience and an Angular + Tailwin
 ## Running the Angular dashboard
 1. Install dependencies and start the dev server:
    ```bash
-   open folder in cmd  /TurboJets_App
+   open folder in cmd  /TurboVets_App
    cd webpage
    npm install
    npm run start
@@ -30,7 +30,7 @@ Setup Emulator or Device to create an APK on, run that device. After successful 
 
 1. Install dependencies:
    ```bash
-   cd flutter_app  to open the app folder (supports ios/android/web) /TurboJets_App/flutter_app
+   cd flutter_app  to open the app folder (supports ios/android/web) /TurboVets_App/flutter_app
    flutter pub get
    ```
 2. Run the app:
