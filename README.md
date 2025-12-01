@@ -6,6 +6,7 @@ This repository contains a Flutter messaging experience and an Angular + Tailwin
 /flutter_app/   # Flutter project
 /webpage/       # Angular dashboard
 ```
+/ TurboJets_App (Assumed Folder name, replace wherver necessary)
 
 ## Prerequisites
 - Flutter SDK
