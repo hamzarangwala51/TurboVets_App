@@ -1,0 +1,16 @@
+name: turbojets_messaging
+version: 1.0.0+1
+description: Messaging app with embedded internal dashboard
+publish_to: 'none'
+
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  webview_flutter: ^4.2.2
+
+flutter:
+  uses-material-design: true
